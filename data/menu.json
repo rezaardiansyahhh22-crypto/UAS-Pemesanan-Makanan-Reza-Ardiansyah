@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Nasi Goreng Spesial",
+    "category": "Makanan Berat",
+    "description": "Nasi goreng gurih dengan telur dan topping pilihan.",
+    "price": 25000,
+    "image": "assets/images/menu/nasi-goreng.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mie Goreng",
+    "category": "Makanan Berat",
+    "description": "Mie goreng dengan sayuran segar dan bumbu khas.",
+    "price": 20000,
+    "image": "assets/images/menu/mie-goreng.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ayam Geprek",
+    "category": "Makanan Berat",
+    "description": "Ayam crispy dengan sambal geprek yang nikmat.",
+    "price": 22000,
+    "image": "assets/images/menu/ayam-geprek.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Bakso Sapi",
+    "category": "Makanan Berat",
+    "description": "Bakso sapi hangat dengan kuah kaldu gurih.",
+    "price": 18000,
+    "image": "assets/images/menu/bakso-sapi.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Soto Ayam",
+    "category": "Makanan Berat",
+    "description": "Soto ayam berkuah segar dengan rempah pilihan.",
+    "price": 20000,
+    "image": "assets/images/menu/soto-ayam.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Ayam Bakar",
+    "category": "Makanan Berat",
+    "description": "Ayam bakar berbumbu dengan aroma yang menggoda.",
+    "price": 28000,
+    "image": "assets/images/menu/ayam-bakar.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Burger Beef",
+    "category": "Makanan Ringan",
+    "description": "Burger dengan patty sapi, sayur, dan saus spesial.",
+    "price": 25000,
+    "image": "assets/images/menu/burger-beef.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Kentang Goreng",
+    "category": "Makanan Ringan",
+    "description": "Kentang goreng renyah dengan taburan bumbu.",
+    "price": 15000,
+    "image": "assets/images/menu/kentang-goreng.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Es Teh Manis",
+    "category": "Minuman",
+    "description": "Teh pilihan dengan es yang menyegarkan.",
+    "price": 5000,
+    "image": "assets/images/menu/es-teh-manis.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Es Jeruk",
+    "category": "Minuman",
+    "description": "Perasan jeruk segar dengan rasa manis alami.",
+    "price": 8000,
+    "image": "assets/images/menu/es-jeruk.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Jus Alpukat",
+    "category": "Minuman",
+    "description": "Jus alpukat lembut dan creamy.",
+    "price": 15000,
+    "image": "assets/images/menu/jus-alpukat.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Es Cokelat",
+    "category": "Dessert",
+    "description": "Minuman cokelat dingin dengan rasa yang kaya.",
+    "price": 12000,
+    "image": "assets/images/menu/es-cokelat.jpg"
+  }
+]
